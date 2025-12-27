@@ -1,0 +1,5 @@
+{
+  "name": "Stripe SaaS Masterclass",
+  "description": "An interactive educational platform exploring Stripe billing scenarios for SaaS platforms, featuring real-time proration simulations, webhook flows, and architectural best practices.",
+  "requestFramePermissions": []
+}
